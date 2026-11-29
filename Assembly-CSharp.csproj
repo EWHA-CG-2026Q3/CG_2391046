@@ -75,6 +75,7 @@
     <Compile Include="Assets\Mid\Mid_PuddleMesh.cs" />
     <Compile Include="Assets\S10\DiamondMesh_Rewinded.cs" />
     <Compile Include="Assets\S09\S09_RotationX.cs" />
+    <Compile Include="Assets\S23\S23_VertexColorGradient.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\S02\S02_CoordinateWarmup.cs" />
     <Compile Include="Assets\S23\S23_BilinearPatch_Finish.cs" />
@@ -97,8 +98,12 @@
     <None Include="Assets\S16\S16_MyCoal.shader" />
     <None Include="Assets\S16\S16_MyShader.shader" />
     <None Include="Assets\S06\S06_OpenGL_Shader.shader" />
+    <None Include="Assets\S23\S20\S20_Toon_Finish.shader" />
     <None Include="Assets\S17\S17_MyTexture.shader" />
     <None Include="Assets\S17\S17_Texture.shader" />
+    <None Include="Assets\S23\S20_Outline_Finish.shader" />
+    <None Include="Assets\S23\S20\S20_VertexColor_Finish.shader" />
+    <None Include="Assets\S23\S23_ToonOutlineVertexColor.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
