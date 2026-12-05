@@ -59,6 +59,7 @@
     <Compile Include="Assets\S10\S10_DiamondChain_Finish.cs" />
     <Compile Include="Assets\S11\PyramidMesh.cs" />
     <Compile Include="Assets\S04_Abs\S04_CustomTetrahedronMesh_Finish.cs" />
+    <Compile Include="Assets\S25\Trigger_OnClickPoint.cs" />
     <Compile Include="Assets\S04\S04_CustomTetrahedronMesh_Finish.cs" />
     <Compile Include="Assets\S13\S13_CustomTetrahedronMesh.cs" />
     <Compile Include="Assets\Mid\Mid_EmberOrbit.cs" />
@@ -1318,12 +1319,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Mathematics">
-      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.VisualEffectGraph.Runtime">
       <HintPath>Library\ScriptAssemblies\Unity.VisualEffectGraph.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Shaders">
