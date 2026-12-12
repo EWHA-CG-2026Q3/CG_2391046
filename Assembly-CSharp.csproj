@@ -79,12 +79,14 @@
     <Compile Include="Assets\S09\S09_RotationX.cs" />
     <Compile Include="Assets\S23\S23_VertexColorGradient.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
+    <Compile Include="Assets\Final\Final_LanternSurface.cs" />
     <Compile Include="Assets\S02\S02_CoordinateWarmup.cs" />
     <Compile Include="Assets\Final\Scripts\Final_StoneArchMesh.cs" />
     <Compile Include="Assets\S23\S23_BilinearPatch_Finish.cs" />
     <Compile Include="Assets\S03\S03_CustomPolygonMesh_Square.cs" />
     <Compile Include="Assets\S09\S09_Shear.cs" />
     <Compile Include="Assets\S04\S04_CustomCubeMesh.cs" />
+    <Compile Include="Assets\Final\Final_LanternSway.cs" />
     <Compile Include="Assets\S03\S03_SingleTriangleMesh_Finish.cs" />
     <Compile Include="Assets\S25\Trigger_OnDragSurface.cs" />
     <Compile Include="Assets\Mid\Mid_GrassMesh.cs" />
