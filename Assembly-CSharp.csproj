@@ -112,6 +112,7 @@
     <None Include="Assets\S17\S17_Texture.shader" />
     <None Include="Assets\S23\S20_Outline_Finish.shader" />
     <None Include="Assets\S23\S20\S20_VertexColor_Finish.shader" />
+    <None Include="Assets\Final\Shaders\Final_HanjiLantern.shader" />
     <None Include="Assets\S23\S23_ToonOutlineVertexColor.shader" />
   </ItemGroup>
   <ItemGroup>
