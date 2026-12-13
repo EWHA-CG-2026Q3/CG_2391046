@@ -89,6 +89,7 @@
     <Compile Include="Assets\Final\Final_LanternSway.cs" />
     <Compile Include="Assets\S03\S03_SingleTriangleMesh_Finish.cs" />
     <Compile Include="Assets\S25\Trigger_OnDragSurface.cs" />
+    <Compile Include="Assets\Final\Scripts\Final_CameraLookAt.cs" />
     <Compile Include="Assets\Final\Scripts\Final_StonePagodaMesh.cs" />
     <Compile Include="Assets\Mid\Mid_GrassMesh.cs" />
     <Compile Include="Assets\S06\S06_RightTriangle_Finish.cs" />
